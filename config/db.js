@@ -3,7 +3,7 @@ const { mongoose } = require("mongoose");
 const connect_DB = () => {
   mongoose
     .connect(
-      "mongodb://localhost:27017")
+      "mongodb+srv://atharvakumbhar08:k4ywPyRcdZEfUYJi@cluster0.6u1nu.mongodb.net/notesdb")
     .then(() => {
       console.log("DB connected successfully");
     })
